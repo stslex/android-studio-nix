@@ -1,6 +1,6 @@
 {
-  "version": "2026.2.2.11",
-  "name": "Android Studio Rabbit 2 | 2026.2.2 Patch 3",
-  "url": "https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.2.2.11/android-studio-rabbit2-patch3-linux.tar.gz",
-  "sha256": "sha256-HHzPbbsKxjduOxXlNglvGHhiG0tVhtgeIlEM2DXxQ40="
+  "version": "2026.2.3.6",
+  "name": "Android Studio Rabbit 3 | 2026.2.3",
+  "url": "https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.2.3.6/android-studio-rabbit3-linux.tar.gz",
+  "sha256": "sha256-v4Nc7863yqo4Zm2JtntrJQLNdeM/DX4cOaM7XzSfCIk="
 }
